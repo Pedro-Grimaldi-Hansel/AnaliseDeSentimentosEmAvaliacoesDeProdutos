@@ -1,0 +1,26 @@
+[
+  {
+    "sample_id": "b2w-006288",
+    "source_row": 6288,
+    "text": "produto violado, entrei em contato com as americanas via telefone e os mesmos estão me enrolando desde o dia 27 de dezembro para acertar um carregador que segunda a própria apple fala que pode ter havia uma violação ou ate mesmo que o aparelho possa ser falso por conta do carregador ultrapassado, estou tendo que carregar o meu produto no notebook via usb pugli da tomada não existe mais no brasil e nem na minha casa, ele é quadrado e estrume obrigando a esperar resposta do fornecedor de vcs sendo que eu comprei no site americanas e não diretamente com eles levando a um sonho de dar de presente ",
+    "label": 0,
+    "overall_rating": 2,
+    "text_hash": "4b2ea6597776c35b7fc4e5a56430094783468ea4a6ccca491feb52fc5683e1a3"
+  },
+  {
+    "sample_id": "b2w-104226",
+    "source_row": 104226,
+    "text": "amei comer pipoca sem ter sido feita no óleo bem melhor e não sobra nenhum milho sem estourar",
+    "label": 1,
+    "overall_rating": 4,
+    "text_hash": "a7c7f9be4dcdb598b3e3e69510cccff1ee521ffcab291a5f2bdeae85b6592d5c"
+  },
+  {
+    "sample_id": "b2w-087112",
+    "source_row": 87112,
+    "text": "o produto responde exatamente a propaganda feita ,",
+    "label": 1,
+    "overall_rating": 5,
+    "text_hash": "9b1a002f689a16e15cd588e274eb67e1bfdb9863bf48496af0be2927e6dc0e27"
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "n_test": 500,
+  "accuracy": 0.916,
+  "precision_positive": 0.9755351681957186,
+  "recall_positive": 0.9036827195467422,
+  "f1_positive": 0.9382352941176471,
+  "f1_negative": 0.86875,
+  "f1_macro": 0.9034926470588236,
+  "f1_weighted": 0.9178066176470588,
+  "auc_roc": 0.9662176485325008,
+  "average_precision": 0.9878006454252353,
+  "confusion_matrix": [
+    [
+      139,
+      8
+    ],
+    [
+      34,
+      319
+    ]
+  ],
+  "classification_report": {
+    "negativo": {
+      "precision": 0.8034682080924855,
+      "recall": 0.9455782312925171,
+      "f1-score": 0.86875,
+      "support": 147.0
+    },
+    "positivo": {
+      "precision": 0.9755351681957186,
+      "recall": 0.9036827195467422,
+      "f1-score": 0.9382352941176471,
+      "support": 353.0
+    },
+    "accuracy": 0.916,
+    "macro avg": {
+      "precision": 0.889501688144102,
+      "recall": 0.9246304754196296,
+      "f1-score": 0.9034926470588236,
+      "support": 500.0
+    },
+    "weighted avg": {
+      "precision": 0.924947481925368,
+      "recall": 0.916,
+      "f1-score": 0.9178066176470588,
+      "support": 500.0
+    }
+  },
+  "f1_macro_ci95": [
+    0.8741967553427011,
+    0.931220256512704
+  ],
+  "model": "llm_00shot",
+  "shots": 0,
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+  "quantization": "Q4_K_M",
+  "total_inference_seconds": 61.86980189968017,
+  "seconds_per_100": 12.373960379936033,
+  "api_cost_usd": 0.0,
+  "prompt_tokens": 83711,
+  "timing_protocol": "soma de latencias HTTP locais; cache de prefixo ativo; sem carga inicial",
+  "score_definition": "softmax condicional dos logits dos tokens 0 e 1; bias igual de +20 cancela na normalizacao",
+  "fingerprint": "d90acd47378474ca0a8583a139c549ca2456352f383d2e5a8631740f275c5bba"
+}

@@ -1,0 +1,33 @@
+{
+  "data_revision": "4639429ec698d7821fc99a0bc665fa213d9fcd5a",
+  "dataset": {
+    "url": "https://raw.githubusercontent.com/americanas-tech/b2w-reviews01/4639429ec698d7821fc99a0bc665fa213d9fcd5a/B2W-Reviews01.csv",
+    "path": "data\\raw\\B2W-Reviews01.csv",
+    "bytes": 49453175,
+    "sha256": "821fb0bf9f7230b0fba4e4f9fadd75a66d1a9ff0b1657810791d33007eb2ab38",
+    "checked_at_utc": "2026-11-26T06:41:57.001680+00:00"
+  },
+  "dataset_readme": {
+    "url": "https://raw.githubusercontent.com/americanas-tech/b2w-reviews01/4639429ec698d7821fc99a0bc665fa213d9fcd5a/README.md",
+    "path": "data\\raw\\README_fonte.md",
+    "bytes": 3423,
+    "sha256": "9b178872cca946b3e0b732ff4ca9d2eb209b68c7513156815718384c02e8e137",
+    "checked_at_utc": "2026-11-26T06:41:57.002682+00:00"
+  },
+  "llama_cpp_version": "b12756",
+  "llama_cpp": {
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12756/llama-b12756-bin-win-cpu-x64.zip",
+    "path": "tools\\llama-cpu.zip",
+    "bytes": 25262079,
+    "sha256": "e0b94f1bbd19715520678b4f0e5b88a7e8d575b628cdac776b5914ba7a0a9ca5",
+    "checked_at_utc": "2026-11-26T06:41:59.383698+00:00"
+  },
+  "model_revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+  "llm": {
+    "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/9217f5db79a29953eb74d5343926648285ec7e67/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "path": "models\\llm\\qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "bytes": 491400032,
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "checked_at_utc": "2026-11-26T06:42:22.490510+00:00"
+  }
+}

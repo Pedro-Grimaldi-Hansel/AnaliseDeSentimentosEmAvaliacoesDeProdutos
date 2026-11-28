@@ -1,0 +1,42 @@
+{
+  "vectorizer_seconds": 0.16836619999958202,
+  "vocabulary_size": 6000,
+  "selection_metric": "validation F1 macro",
+  "svm_trials": [
+    {
+      "C": 0.1,
+      "validation_f1_macro": 0.9164360921802752
+    },
+    {
+      "C": 1.0,
+      "validation_f1_macro": 0.924930560768711
+    },
+    {
+      "C": 10.0,
+      "validation_f1_macro": 0.9333333333333333
+    }
+  ],
+  "mlp_trials": [
+    {
+      "alpha": 0.0001,
+      "best_epoch": 2,
+      "epochs_executed": 9,
+      "validation_f1_macro": 0.936602684144819
+    },
+    {
+      "alpha": 0.001,
+      "best_epoch": 4,
+      "epochs_executed": 11,
+      "validation_f1_macro": 0.934299855459682
+    }
+  ],
+  "mlp_balanced_train_size": 5648,
+  "mlp_balanced_class_counts": {
+    "0": 2824,
+    "1": 2824
+  },
+  "selected_mlp_alpha": 0.0001,
+  "selected_mlp_epoch": 2,
+  "selected_svm_C": 10.0,
+  "mlp_parameters": 778497
+}

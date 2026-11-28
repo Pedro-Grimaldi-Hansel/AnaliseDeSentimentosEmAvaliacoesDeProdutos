@@ -1,0 +1,50 @@
+# Ambientes virtuais e caches Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Dados baixados e particoes regeneradas pelo pipeline
+/data/raw/*
+!/data/raw/README_fonte.md
+/data/processed/
+
+# Pesos treinados, LLM e executaveis baixados
+/models/
+/tools/
+
+# Respostas brutas volumosas; manter metricas, previsoes e figuras no Git
+/results/llm_raw/
+
+# Temporarios, exportacoes intermediarias e logs
+/tmp/
+/output/
+*.log
+*.part
+*.tmp
+*.bak
+
+# Configuracao local e credenciais
+/scripts/runtime_paths.json
+/scripts/runtime_paths.example.json
+/scripts/build_slides.mjs
+/scripts/export_slide_pdf.py
+/gerar_apresentacao.ps1
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Arquivos locais de editores e do sistema
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

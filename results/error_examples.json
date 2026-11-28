@@ -1,0 +1,191 @@
+[
+  {
+    "model": "svm",
+    "sample_id": "b2w-044398",
+    "text": "para quem é colecionador, fica a informação: box em amaury.",
+    "label": 0,
+    "rating": 1,
+    "prediction": 1,
+    "score": 1.8247089089487607
+  },
+  {
+    "model": "svm",
+    "sample_id": "b2w-067841",
+    "text": "acho que antes de vender um produto a loja deve se certificar que o produto esteja em ótimo estado, pois isso gera um constrangimento para quem compra.",
+    "label": 0,
+    "rating": 1,
+    "prediction": 1,
+    "score": 1.6312645818246547
+  },
+  {
+    "model": "svm",
+    "sample_id": "b2w-060304",
+    "text": "houve demora na entrega. o funcionário do correio explicou que a demora se deveu totalmente a atitudes do correio.. solicito corrigirem a avaliação dada ao fornecedor que só falhou um pouco na comunicação, e talvez acompanhamento.",
+    "label": 1,
+    "rating": 5,
+    "prediction": 0,
+    "score": -1.6290396149815451
+  },
+  {
+    "model": "mlp",
+    "sample_id": "b2w-067841",
+    "text": "acho que antes de vender um produto a loja deve se certificar que o produto esteja em ótimo estado, pois isso gera um constrangimento para quem compra.",
+    "label": 0,
+    "rating": 1,
+    "prediction": 1,
+    "score": 0.99895441532135
+  },
+  {
+    "model": "mlp",
+    "sample_id": "b2w-044398",
+    "text": "para quem é colecionador, fica a informação: box em amaury.",
+    "label": 0,
+    "rating": 1,
+    "prediction": 1,
+    "score": 0.9979497790336608
+  },
+  {
+    "model": "mlp",
+    "sample_id": "b2w-113288",
+    "text": "comprei esse aparelho por esse site, e me mandaram um e-mail dizendo que houve algum problema na entrega e que eu deveria entrar em contato com a empresa que vendeu. eu achei que tinha comprado com a responsabilidade da americanas. acredito nessa empresa e sei que essa compra não vai me trazer dor de cabeça. por favor que a americanas entrem em contato comigo, pois os e-mails que me manda são envio eletrônicos e eu não posso interagir. aguardo respostas por favor ou o produto a qual comprei. abraço",
+    "label": 1,
+    "rating": 5,
+    "prediction": 0,
+    "score": 0.0026547203306108
+  },
+  {
+    "model": "llm_00shot",
+    "sample_id": "b2w-023974",
+    "text": "só estou encontrando dificuldade de encontrar capinhas.",
+    "label": 1,
+    "rating": 5,
+    "prediction": 0,
+    "score": 0.0808832354937795
+  },
+  {
+    "model": "llm_00shot",
+    "sample_id": "b2w-012033",
+    "text": "os produtos são ótimos, mas nao recomendo essa loja lado mix. pra ela eu dou nota 0. atrasou na entrega e ainda não mandou o kit correto. faltou justo a toalha do chase, o preferido de 99% dos meninos. veio toalha repetida. achei falta de respeito. não comprem dessa loja.",
+    "label": 1,
+    "rating": 5,
+    "prediction": 0,
+    "score": 0.1635497833538792
+  },
+  {
+    "model": "llm_00shot",
+    "sample_id": "b2w-108274",
+    "text": "fica muito bonito quando passa a luz do sol. as cores cintilam. --------------------------------------------------------------------------------------------------------------------------fica muito bonito quando passa a luz do sol. as cores cintilam. só não gostei dessa avaliação das americanas. disse que meu comentário era muito curto e não permitiu postar. muito chato ter que escrever um tratado aqui. tenho mais o que fazer.",
+    "label": 1,
+    "rating": 4,
+    "prediction": 0,
+    "score": 0.1746933423694125
+  },
+  {
+    "model": "llm_03shot",
+    "sample_id": "b2w-023974",
+    "text": "só estou encontrando dificuldade de encontrar capinhas.",
+    "label": 1,
+    "rating": 5,
+    "prediction": 0,
+    "score": 0.0003820140925596
+  },
+  {
+    "model": "llm_03shot",
+    "sample_id": "b2w-004482",
+    "text": "produto de ótima qualidade, só atrasou a chegada por parte da distribuidora, e a americanas ficou solicitando que eu assinalasse que o produto chegou e ele não havia chegado, achei desorganizado.",
+    "label": 1,
+    "rating": 5,
+    "prediction": 0,
+    "score": 0.0043891655792163
+  },
+  {
+    "model": "llm_03shot",
+    "sample_id": "b2w-115272",
+    "text": ".................................................................................................",
+    "label": 1,
+    "rating": 5,
+    "prediction": 0,
+    "score": 0.0066418059666648
+  },
+  {
+    "model": "llm_05shot",
+    "sample_id": "b2w-023974",
+    "text": "só estou encontrando dificuldade de encontrar capinhas.",
+    "label": 1,
+    "rating": 5,
+    "prediction": 0,
+    "score": 0.0006247457784836
+  },
+  {
+    "model": "llm_05shot",
+    "sample_id": "b2w-004482",
+    "text": "produto de ótima qualidade, só atrasou a chegada por parte da distribuidora, e a americanas ficou solicitando que eu assinalasse que o produto chegou e ele não havia chegado, achei desorganizado.",
+    "label": 1,
+    "rating": 5,
+    "prediction": 0,
+    "score": 0.0024463063404513
+  },
+  {
+    "model": "llm_05shot",
+    "sample_id": "b2w-012033",
+    "text": "os produtos são ótimos, mas nao recomendo essa loja lado mix. pra ela eu dou nota 0. atrasou na entrega e ainda não mandou o kit correto. faltou justo a toalha do chase, o preferido de 99% dos meninos. veio toalha repetida. achei falta de respeito. não comprem dessa loja.",
+    "label": 1,
+    "rating": 5,
+    "prediction": 0,
+    "score": 0.0046391508509206
+  },
+  {
+    "model": "llm_10shot",
+    "sample_id": "b2w-023974",
+    "text": "só estou encontrando dificuldade de encontrar capinhas.",
+    "label": 1,
+    "rating": 5,
+    "prediction": 0,
+    "score": 0.0001867280314979
+  },
+  {
+    "model": "llm_10shot",
+    "sample_id": "b2w-012033",
+    "text": "os produtos são ótimos, mas nao recomendo essa loja lado mix. pra ela eu dou nota 0. atrasou na entrega e ainda não mandou o kit correto. faltou justo a toalha do chase, o preferido de 99% dos meninos. veio toalha repetida. achei falta de respeito. não comprem dessa loja.",
+    "label": 1,
+    "rating": 5,
+    "prediction": 0,
+    "score": 0.0006686903963082
+  },
+  {
+    "model": "llm_10shot",
+    "sample_id": "b2w-004482",
+    "text": "produto de ótima qualidade, só atrasou a chegada por parte da distribuidora, e a americanas ficou solicitando que eu assinalasse que o produto chegou e ele não havia chegado, achei desorganizado.",
+    "label": 1,
+    "rating": 5,
+    "prediction": 0,
+    "score": 0.0011237509172038
+  },
+  {
+    "model": "llm_20shot",
+    "sample_id": "b2w-023974",
+    "text": "só estou encontrando dificuldade de encontrar capinhas.",
+    "label": 1,
+    "rating": 5,
+    "prediction": 0,
+    "score": 6.471058589040007e-05
+  },
+  {
+    "model": "llm_20shot",
+    "sample_id": "b2w-004482",
+    "text": "produto de ótima qualidade, só atrasou a chegada por parte da distribuidora, e a americanas ficou solicitando que eu assinalasse que o produto chegou e ele não havia chegado, achei desorganizado.",
+    "label": 1,
+    "rating": 5,
+    "prediction": 0,
+    "score": 0.0001416246992718
+  },
+  {
+    "model": "llm_20shot",
+    "sample_id": "b2w-127338",
+    "text": "excelente, só que pedi redonda e me mandaram uma de outro modelo.",
+    "label": 1,
+    "rating": 4,
+    "prediction": 0,
+    "score": 0.0002219077827521
+  }
+]

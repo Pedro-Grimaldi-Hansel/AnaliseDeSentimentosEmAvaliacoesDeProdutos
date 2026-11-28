@@ -1,0 +1,230 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "requirement": "Dados separados sem textos identicos",
+      "passed": true,
+      "evidence": "data/processed/{train,validation,test}.csv"
+    },
+    {
+      "requirement": "Mesmo teste para svm",
+      "passed": true,
+      "evidence": "results/predictions/svm.csv"
+    },
+    {
+      "requirement": "Metricas reais reproduzidas para svm",
+      "passed": true,
+      "evidence": "results/metrics/svm.json"
+    },
+    {
+      "requirement": "Mesmo teste para mlp",
+      "passed": true,
+      "evidence": "results/predictions/mlp.csv"
+    },
+    {
+      "requirement": "Metricas reais reproduzidas para mlp",
+      "passed": true,
+      "evidence": "results/metrics/mlp.json"
+    },
+    {
+      "requirement": "Mesmo teste para llm_00shot",
+      "passed": true,
+      "evidence": "results/predictions/llm_00shot.csv"
+    },
+    {
+      "requirement": "Metricas reais reproduzidas para llm_00shot",
+      "passed": true,
+      "evidence": "results/metrics/llm_00shot.json"
+    },
+    {
+      "requirement": "Inferencias completas para llm_00shot",
+      "passed": true,
+      "evidence": "results/llm_raw/llm_00shot.jsonl"
+    },
+    {
+      "requirement": "Respostas validas sem truncar contexto para llm_00shot",
+      "passed": true,
+      "evidence": "results/llm_raw/llm_00shot.jsonl"
+    },
+    {
+      "requirement": "Respostas brutas coincidem com previsoes de llm_00shot",
+      "passed": true,
+      "evidence": "results/llm_raw/llm_00shot.jsonl"
+    },
+    {
+      "requirement": "Mesmo teste para llm_03shot",
+      "passed": true,
+      "evidence": "results/predictions/llm_03shot.csv"
+    },
+    {
+      "requirement": "Metricas reais reproduzidas para llm_03shot",
+      "passed": true,
+      "evidence": "results/metrics/llm_03shot.json"
+    },
+    {
+      "requirement": "Inferencias completas para llm_03shot",
+      "passed": true,
+      "evidence": "results/llm_raw/llm_03shot.jsonl"
+    },
+    {
+      "requirement": "Respostas validas sem truncar contexto para llm_03shot",
+      "passed": true,
+      "evidence": "results/llm_raw/llm_03shot.jsonl"
+    },
+    {
+      "requirement": "Respostas brutas coincidem com previsoes de llm_03shot",
+      "passed": true,
+      "evidence": "results/llm_raw/llm_03shot.jsonl"
+    },
+    {
+      "requirement": "Mesmo teste para llm_05shot",
+      "passed": true,
+      "evidence": "results/predictions/llm_05shot.csv"
+    },
+    {
+      "requirement": "Metricas reais reproduzidas para llm_05shot",
+      "passed": true,
+      "evidence": "results/metrics/llm_05shot.json"
+    },
+    {
+      "requirement": "Inferencias completas para llm_05shot",
+      "passed": true,
+      "evidence": "results/llm_raw/llm_05shot.jsonl"
+    },
+    {
+      "requirement": "Respostas validas sem truncar contexto para llm_05shot",
+      "passed": true,
+      "evidence": "results/llm_raw/llm_05shot.jsonl"
+    },
+    {
+      "requirement": "Respostas brutas coincidem com previsoes de llm_05shot",
+      "passed": true,
+      "evidence": "results/llm_raw/llm_05shot.jsonl"
+    },
+    {
+      "requirement": "Mesmo teste para llm_10shot",
+      "passed": true,
+      "evidence": "results/predictions/llm_10shot.csv"
+    },
+    {
+      "requirement": "Metricas reais reproduzidas para llm_10shot",
+      "passed": true,
+      "evidence": "results/metrics/llm_10shot.json"
+    },
+    {
+      "requirement": "Inferencias completas para llm_10shot",
+      "passed": true,
+      "evidence": "results/llm_raw/llm_10shot.jsonl"
+    },
+    {
+      "requirement": "Respostas validas sem truncar contexto para llm_10shot",
+      "passed": true,
+      "evidence": "results/llm_raw/llm_10shot.jsonl"
+    },
+    {
+      "requirement": "Respostas brutas coincidem com previsoes de llm_10shot",
+      "passed": true,
+      "evidence": "results/llm_raw/llm_10shot.jsonl"
+    },
+    {
+      "requirement": "Mesmo teste para llm_20shot",
+      "passed": true,
+      "evidence": "results/predictions/llm_20shot.csv"
+    },
+    {
+      "requirement": "Metricas reais reproduzidas para llm_20shot",
+      "passed": true,
+      "evidence": "results/metrics/llm_20shot.json"
+    },
+    {
+      "requirement": "Inferencias completas para llm_20shot",
+      "passed": true,
+      "evidence": "results/llm_raw/llm_20shot.jsonl"
+    },
+    {
+      "requirement": "Respostas validas sem truncar contexto para llm_20shot",
+      "passed": true,
+      "evidence": "results/llm_raw/llm_20shot.jsonl"
+    },
+    {
+      "requirement": "Respostas brutas coincidem com previsoes de llm_20shot",
+      "passed": true,
+      "evidence": "results/llm_raw/llm_20shot.jsonl"
+    },
+    {
+      "requirement": "Few-shot somente com exemplos de treino",
+      "passed": true,
+      "evidence": "prompts/few_shot_examples.json"
+    },
+    {
+      "requirement": "Dois a tres exemplos da base",
+      "passed": true,
+      "evidence": "results/dataset_examples.json"
+    },
+    {
+      "requirement": "Pelo menos dois modelos e selecao por validacao",
+      "passed": true,
+      "evidence": "results/model_selection.json"
+    },
+    {
+      "requirement": "Comparacao de metricas tempo e custo",
+      "passed": true,
+      "evidence": "results/comparison.csv"
+    },
+    {
+      "requirement": "Matrizes de confusao",
+      "passed": true,
+      "evidence": "results/figures/confusion_matrices.png"
+    },
+    {
+      "requirement": "Relatorio tecnico",
+      "passed": true,
+      "evidence": "docs/relatorio_tecnico.pdf"
+    },
+    {
+      "requirement": "Explicacao passo a passo",
+      "passed": true,
+      "evidence": "docs/guia_passo_a_passo.md"
+    },
+    {
+      "requirement": "Apresentacao editavel",
+      "passed": true,
+      "evidence": "docs/apresentacao.pptx"
+    },
+    {
+      "requirement": "Roteiro de apresentacao remota",
+      "passed": true,
+      "evidence": "docs/roteiro_apresentacao.md"
+    },
+    {
+      "requirement": "Integridade da base",
+      "passed": true,
+      "evidence": "assets_manifest.json"
+    },
+    {
+      "requirement": "Versao e integridade do LLM",
+      "passed": true,
+      "evidence": "assets_manifest.json"
+    },
+    {
+      "requirement": "Graficos incorporados no PowerPoint, sem arquivos externos",
+      "passed": true,
+      "evidence": "docs/apresentacao.pptx"
+    },
+    {
+      "requirement": "PDF com os 16 slides",
+      "passed": true,
+      "evidence": "docs/apresentacao.pdf"
+    },
+    {
+      "requirement": "Apresentacao entregue e a versao validada",
+      "passed": true,
+      "evidence": "results/presentation_validation.json"
+    },
+    {
+      "requirement": "Relatorio tecnico completo com 12 paginas",
+      "passed": true,
+      "evidence": "docs/relatorio_tecnico.pdf"
+    }
+  ]
+}
